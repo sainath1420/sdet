@@ -69,7 +69,7 @@ playwright install
 
 ```bash
 
-git clone https://github.com/WaiGenie/SDET-GENIE.git
+git clone https://github.com/sainath1420/sdet.git
 
 cd SDET-GENIE
 
@@ -151,7 +151,7 @@ For full license details, see the [LICENSE](LICENSE) file or visit [GNU AGPL-3.0
 
 - Open a GitHub Discussion
 - Check existing issues
-- Join our community Discord - https://discord.gg/QqF68r39
+- Join our community Discord
 
 ## 📚 Blog Post
 
@@ -214,4 +214,3 @@ Demo - https://youtu.be/z0fSNoUZTzw?si=xrfbDsGWlnTJzcYK
      )
 ```
 
-**Made with ❤️ by the WaiGenie Team**
